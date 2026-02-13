@@ -39,7 +39,7 @@ local gaps = {
 }
 
 local gui = Instance.new("ScreenGui")
-gui.Name = "KauanHub"
+gui.Name = "Zedas hub"
 gui.ResetOnSpawn = false
 gui.Parent = player:WaitForChild("PlayerGui")
 
@@ -59,7 +59,7 @@ top.BackgroundColor3 = Color3.fromRGB(50,50,50)
 local title = Instance.new("TextLabel", top)
 title.Size = UDim2.new(1,-30,1,0)
 title.Position = UDim2.new(0,8,0,0)
-title.Text = "Kauan Hub"
+title.Text = "Zedas hub"
 title.BackgroundTransparency = 1
 title.TextColor3 = Color3.new(1,1,1)
 title.Font = Enum.Font.GothamBold
